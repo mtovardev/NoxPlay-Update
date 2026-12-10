@@ -1,8 +1,8 @@
 ﻿{
   "versionName": "3.3.1",
   "versionCode": 15,
-  "apkUrl": "https://github.com/mtovardev/NoxPlay-Update/releases/download/v3.3.1/app-release.apk",
+  "apkUrl": "https://raw.githubusercontent.com/mtovardev/NoxPlay-Update/main/app-release.apk",
   "sha256": "80e0d95f7981e5a251e1356aaeec1156b298152c58c4f4062da0a5e97ce6643b",
   "mandatory": false,
-  "publishedAt": "2026-12-10T12:42:00Z"
+  "publishedAt": "2026-12-10T13:15:00Z"
 }
