@@ -1,0 +1,13 @@
+name: NoxPlay Push Scheduler
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+jobs:
+  push-tick:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger NoxPlay scheduled FCM tick
+        run: curl -sSf https://backend-old-studio.vercel.app/api/cron/push-tick
